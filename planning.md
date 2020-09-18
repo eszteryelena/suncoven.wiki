@@ -1,5 +1,5 @@
 ## Plan:
-I plan for my game to be a game where you must dodge enemies and bullets coming from right to left. I plan for the player to control a spaceship which can fire back upon the enemies. I have planned for 3 types of enemies, each acting slightly differently to the rest. I want the game to have multiple levels that range in difficulty. I want there to be powerups that grant the player different advantages.
+I plan for my game to be a game where you must dodge cauldrons and potions coming from right to left. I plan for the player to control a character which can fire back upon the enemies. I want the game to have multiple levels that range in difficulty. I want there to be powerups that grant the player different advantages.
 
 ## concept:
 Load the Beginning form, after the play button has been clicked then load the selectCharacter form. If the highscore button is clicked then show the highscores list, and if the exit button is clicked close the form. <br><br>
