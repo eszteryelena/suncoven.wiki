@@ -23,24 +23,36 @@ the amount of potions on the screen is determined by the level of difficulty tha
 ***
 
 ### players:
-there are three potential avaratrs that the payer can select these are selected from the selctcharacter form that the player choses when they satrt the game. <br><br>
+there are three potential avaratrs that the payer can select these are selected from the selctcharacter form that the player choses when they satrt the game. The payers move across the screen using the arrow keys. <br><br>
 <img align="left" width="100" height="100" src="https://iili.io/2zBmD7.png"><img align="left" width="100" height="100" src="https://iili.io/2zC9Ve.png"><img align="left" width="100" height="100" src="https://iili.io/2zCdKb.png">
+<br><br><br>
+
+***
+###powerups:
+these are created using the collect and potion classes.
+<br>
+**collect:**
+this appears on the screen so that if the user hits a rainbow then the user's score increase by five.
+the speed at which the rainbow travels at is determined by the level of difficulty that the user is up to.  
+
+**potion **
+this appears on the screen so that if the user hits a potion then the user's lives will be increased by one.
+the amount of potions on the screen is determined by the level of difficulty that the user is up to.    
+<img align="left" width="100" height="100" src="https://iili.io/2zBa6b.png">    
+<img align="left" width="100" height="100" src="https://iili.io/2zB0cx.png">
+
+<br><br><br>
+
+***
 
 
-### You:
-Your ship:
-Type 1
+### bullets:
+These will be fired when the user presses the space bar. Depending on the level that the user is at the theme of the bullet will be different. The bullet will fly across the screen and then if it hits a cauldron it will disappear and the planet will move back to the start of the form.
+<br>
+**themes:**
+The bullet them will depend on the theme of the level. If the user is paying the water level then the bullet will appear as a water droplet, if the user is playing on the fire level then the bullet will appear as a fire shoot, if the user is playing on the earth form then the bullet will appear as a flower. If the user is playing on the celestial form then the bullet will appear as a star.
 
-### Bullets:
-You:
-Kiwi
-Enemy 1:
-Type 1
-Enemy 2:
-Type 2
-Enemy 3:
-Type 3
+<br><br>
+<img align="left" width="100" height="100" src="https://iili.io/2zCKHQ.png"><img align="left" width="100" height="100" src="https://iili.io/2zCnx1.png"><img align="left" width="100" height="100" src="https://iili.io/2zqGQn.png"><img align="left" width="100" height="100" src="https://iili.io/2zfsXn.png">
 
-### Mechanics:
-I want the player to be able to move with the arrow keys, and fire with the space bar.
-There will be 2 types of enemies, which effect the gam differently, i.e the green potion will reduce the score, and the cauldron will reduce the players lives.
+
