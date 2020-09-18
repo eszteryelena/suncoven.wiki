@@ -1,6 +1,13 @@
 ## Plan:
 I plan for my game to be a game where you must dodge enemies and bullets coming from right to left. I plan for the player to control a spaceship which can fire back upon the enemies. I have planned for 3 types of enemies, each acting slightly differently to the rest. I want the game to have multiple levels that range in difficulty. I want there to be powerups that grant the player different advantages.
 
+## concept:
+***
+
+## wire frames:
+***
+
+
 ## Plan for each element:
 ***
 ### Enemies:
