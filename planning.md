@@ -16,7 +16,6 @@ Repeat Until the User reaches level five and completes the quest _Or the user cl
 <img align="left" width="500" height="300" src=" https://freeimage.host/i/2zx7OQ">    
 <br><br><br><br><br><br><br><br><br><br><br><br>
 
-***
 
 ## Plan for each element:
 ### Enemies:
