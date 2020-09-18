@@ -13,7 +13,7 @@ the speed at which the cauldron travels at is determined by the level of difficu
 **potion death**
 this appears on the screen so that if the user hits a potion then the user's score will be reduced by five.
 the amount of potions on the screen is determined by the level of difficulty that the user is up to.
-![death potion](https://i.ibb.co/89HrwLW/potion.png)
+<img align="left" width="100" height="100" src="https://i.ibb.co/fQJXkSy/potion.png">
 
 
 Type 2
