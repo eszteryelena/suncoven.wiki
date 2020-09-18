@@ -8,13 +8,13 @@ these are named used the bad and death classes
 **cauldron:**
 this appears on the screen so that if the user hits a cauldron then the user's lives will be reduced by one.
 the speed at which the cauldron travels at is determined by the level of difficulty that the user is up to.
-![cauldron](https://i.ibb.co/Ydw9PzB/cauldron.png)
+![cauldron](https://i.ibb.co/MpMKChz/cauldron.png)
 
 
 **potion death**
 this appears on the screen so that if the user hits a potion then the user's score will be reduced by five.
 the amount of potions on the screen is determined by the level of difficulty that the user is up to.
-![death potion](https://i.ibb.co/qYnqy8K/death-potion.png)
+![death potion](https://i.ibb.co/89HrwLW/potion.png)
 
 
 Type 2
