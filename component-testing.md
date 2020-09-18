@@ -13,18 +13,17 @@ and will not accept numbers, dashes etc. This is what the video shows.
 ```
 the video shows that the game works on multiple levels, while I did 
 not create a video that shows that the game works on every level, it 
-does include first, last, and some degree of middle levels which are 
-playable, and that it will load
+does include first, and second levels
+ and that it will load, and that the select character works
 ```
 
 **for the select character**
 ```
-it is shown that the game will load as Megara and as Hercules. 
-This is played in the gameplay video.
+it is shown that the game will load as select1, select2, and select 3 
 ```
-**for the blast**
+**for the missile**
 ```
-This shows that the blast does fire and adds to the score of the game.
+This shows that the blast does fire and adds to the changes the location of the cauldrons when they are hit
 ```
 
 please note, that the glitches in these clips ARE NOt glitches in the game, but results of rendering the video on after effects.
