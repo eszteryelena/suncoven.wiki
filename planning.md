@@ -15,11 +15,11 @@ the amount of potions on the screen is determined by the level of difficulty tha
 <img align="left" width="100" height="100" src="https://i.ibb.co/fQJXkSy/potion.png">    
 <img align="left" width="100" height="100" src="https://i.ibb.co/MpMKChz/cauldron.png">
 
-***
 
-<br><br><br>
+
+<br><br>***<br>
 ### players:
-there are three potential avaratrs that the payer can select these are selected from the selctcharacter form that the player choses when they satrt the game. 
+there are three potential avaratrs that the payer can select these are selected from the selctcharacter form that the player choses when they satrt the game. <br><br>
 <img align="left" width="100" height="100" src="https://iili.io/2zBmD7.png"><img align="left" width="100" height="100" src="https://iili.io/2zC9Ve.png"><img align="left" width="100" height="100" src="https://iili.io/2zCdKb.png">
 
 
