@@ -2,14 +2,20 @@
 I plan for my game to be a game where you must dodge enemies and bullets coming from right to left. I plan for the player to control a spaceship which can fire back upon the enemies. I have planned for 3 types of enemies, each acting slightly differently to the rest. I want the game to have multiple levels that range in difficulty. I want there to be powerups that grant the player different advantages.
 
 ## concept:
-***
+Load the Beginning form, after the play button has been clicked then load the selectCharacter form. If the highscore button is clicked then show the highscores list, and if the exit button is clicked close the form.
+ If select1 is selected then make the character to play as select 1, or if select2 is selected then make the character to play as select 2, or if select3 is selected then make the character to play as select 3. Then load the typename form.
+When the name has been typed in and it is appropriate, And the play button is clicked, then load the change form.
+Load the level system. If Level = 1 then the user will select the water level, if the level is equal to two then the user will select the fire level, if the level is equal to three load the earth level, and if the level is equal to four load the celestial level.
+Load the primary screen. Declare the variables that will be used. When loaded enable all the timers to start the game.  Repeat Move bad across the screen. Move the player’s character up and down , left and right in response to the arrow keys. If a cauldron reaches the left of the screen then Place cauldron at the right of the screen. If a cauldron  hits the player’  then Decrease lives by 1 Display the lives. If the player hits a rainbow then increase score by either 5 or 10. Display the score.
+If players score is equal to a 100 then Stop the timers, and pause the game, _Hide the form _ Open the change which corresponds the level that the player is up to Close the primary form
+When the player clicks begin on the level that they are up to The change form will hide, the next level form will reopen and the speed of the cauldron, the background image, and the bullet image will change to correspond with the level. The change form will close
+Repeat Until the User reaches level five and completes the quest _Or the user clicks quit _ Or the user runs out of lives and they lose the game Then the game will close or the user can play again.
 
-## wire frames:
-***
 
+## wire frame:
+<img align="left" width="500" height="300" src=" https://freeimage.host/i/2zx7OQ">    
 
 ## Plan for each element:
-***
 ### Enemies:
 these are named used the bad and death classes
 <br>
