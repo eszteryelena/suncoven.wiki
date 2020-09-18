@@ -2,11 +2,9 @@
 I plan for my game to be a game where you must dodge enemies and bullets coming from right to left. I plan for the player to control a spaceship which can fire back upon the enemies. I have planned for 3 types of enemies, each acting slightly differently to the rest. I want the game to have multiple levels that range in difficulty. I want there to be powerups that grant the player different advantages.
 
 ## Plan for each element:
+***
 ### Enemies:
 these are named used the bad and death classes
-
-
-***
 **cauldron:**
 this appears on the screen so that if the user hits a cauldron then the user's lives will be reduced by one.
 the speed at which the cauldron travels at is determined by the level of difficulty that the user is up to.  
@@ -19,6 +17,7 @@ the amount of potions on the screen is determined by the level of difficulty tha
 
 ***
 
+<br><br><br>
 ### players:
 there are three potential avaratrs that the payer can select these are selected from the selctcharacter form that the player choses when they satrt the game. 
 <img align="left" width="100" height="100" src="https://iili.io/2zBmD7.png"><img align="left" width="100" height="100" src="https://iili.io/2zC9Ve.png"><img align="left" width="100" height="100" src="https://iili.io/2zCdKb.png">
