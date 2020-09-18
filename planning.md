@@ -10,7 +10,8 @@ this appears on the screen so that if the user hits a cauldron then the user's l
 the speed at which the cauldron travels at is determined by the level of difficulty that the user is up to.  
     
 <img align="left" width="100" height="100" src="https://i.ibb.co/fQJXkSy/potion.png">
-/
+
+***
 
 **potion death**
 this appears on the screen so that if the user hits a potion then the user's score will be reduced by five.
@@ -18,11 +19,11 @@ the amount of potions on the screen is determined by the level of difficulty tha
     
 <img align="left" width="100" height="100" src="https://i.ibb.co/MpMKChz/cauldron.png">
 
+***
+### players:
+there are three potential avaratrs that the payer can select these are selected from the selctcharacter form that the player choses when they satrt the game. 
+<img align="left" width="100" height="100" src="https://freeimage.host/i/select1.2zC9Ve"><img align="left" width="100" height="100" src="https://freeimage.host/i/select2.2zC9Ve"><img align="left" width="100" height="100" src="https://freeimage.host/i/select3.2zC9Ve">
 
-Type 2
-Type 3:
-High speed, low fire rate.
-Type 3
 
 ### You:
 Your ship:
