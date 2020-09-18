@@ -1,0 +1,39 @@
+## Plan:
+I plan for my game to be a game where you must dodge enemies and bullets coming from right to left. I plan for the player to control a spaceship which can fire back upon the enemies. I have planned for 3 types of enemies, each acting slightly differently to the rest. I want the game to have multiple levels that range in difficulty. I want there to be powerups that grant the player different advantages.
+
+## Plan for each element:
+### Enemies:
+these are named used the bad and death classes
+
+**cauldron:**
+this appears on the screen so that if the user hits a cauldron then the user's lives will be reduced by one.
+the speed at which the cauldron travels at is determined by the level of difficulty that the user is up to.
+![](https://ibb.co/8xt3NWg)
+
+**potion death**
+this appears on the screen so that if the user hits a potion then the user's score will be reduced by five.
+the amount of potions on the screen is determined by the level of difficulty that the user is up to.
+![](https://ibb.co/8xt3NWg https://ibb.co/7tzMYDP)
+
+Type 2
+Type 3:
+High speed, low fire rate.
+Type 3
+
+### You:
+Your ship:
+Type 1
+
+### Bullets:
+You:
+Kiwi
+Enemy 1:
+Type 1
+Enemy 2:
+Type 2
+Enemy 3:
+Type 3
+
+### Mechanics:
+I want the player to be able to move with the arrow keys, and fire with the space bar.
+There will be 2 types of enemies, which effect the gam differently, i.e the green potion will reduce the score, and the cauldron will reduce the players lives.
