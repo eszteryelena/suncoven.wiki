@@ -10,6 +10,7 @@ this appears on the screen so that if the user hits a cauldron then the user's l
 the speed at which the cauldron travels at is determined by the level of difficulty that the user is up to.  
     
 <img align="left" width="100" height="100" src="https://i.ibb.co/fQJXkSy/potion.png">
+/
 
 **potion death**
 this appears on the screen so that if the user hits a potion then the user's score will be reduced by five.
